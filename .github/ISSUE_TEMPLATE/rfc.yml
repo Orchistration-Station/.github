@@ -1,0 +1,29 @@
+name: RFC proposal
+description: Propose a public contract or architectural change.
+title: "rfc: "
+labels: [rfc]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed contract
+    validations:
+      required: true
+  - type: textarea
+    id: invariants
+    attributes:
+      label: Preserved invariants
+    validations:
+      required: true
+  - type: textarea
+    id: migration
+    attributes:
+      label: Compatibility and migration
+    validations:
+      required: true
