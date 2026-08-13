@@ -1,6 +1,6 @@
 # Contributing
 
-The canonical contributor guide lives in [`Orchistration-Station/station/CONTRIBUTING.md`](https://github.com/Orchistration-Station/station/blob/main/CONTRIBUTING.md).
+The canonical contributor guide lives in [`Orchestration-Station/station/CONTRIBUTING.md`](https://github.com/Orchestration-Station/station/blob/main/CONTRIBUTING.md).
 
 Organisation-wide expectations:
 

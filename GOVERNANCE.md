@@ -1,6 +1,6 @@
 # Governance
 
-Orchistration Station uses evidence-backed, version-controlled governance.
+Orchestration Station uses evidence-backed, version-controlled governance.
 
 ## Decision classes
 
