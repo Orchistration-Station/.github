@@ -1,8 +1,8 @@
-# Orchistration Station
+# Orchestration Station
 
 **A vendor-neutral station for context-native actors, typed orchestration loops, evidence-backed character sheets, and verifiable work.**
 
-Today’s model is only one performer inside a larger system. Orchistration Station separates the persistent actor from the model, keeps large context addressable rather than permanently pasted into attention, compiles natural-language intent into typed loop specifications, and records every meaningful action as durable evidence.
+Today’s model is only one performer inside a larger system. Orchestration Station separates the persistent actor from the model, keeps large context addressable rather than permanently pasted into attention, compiles natural-language intent into typed loop specifications, and records every meaningful action as durable evidence.
 
 ## The foundation
 
@@ -16,7 +16,7 @@ The project combines five ideas into one executable architecture:
 
 ## Start here
 
-The canonical repository is **[`station`](https://github.com/Orchistration-Station/station)**. It contains:
+The canonical repository is **[`station`](https://github.com/Orchestration-Station/station)**. It contains:
 
 - the v0alpha1 Context ISA, Loop IR, and character-sheet specifications;
 - a runnable Python reference runtime and CLI;
